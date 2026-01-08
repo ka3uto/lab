@@ -1,0 +1,103 @@
+body {
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #333;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+/* --- Стилі для Темної Теми --- */
+body.dark-theme {
+    background-color: #1a1a1a;
+    color: #f0f0f0;
+}
+
+body.dark-theme .intro, 
+body.dark-theme .features, 
+body.dark-theme .links {
+    background-color: #2c2c2c;
+    color: #f0f0f0;
+    box-shadow: 0 2px 5px rgba(255,255,255,0.1);
+}
+
+body.dark-theme a {
+    color: #ff8c69;
+}
+/* ----------------------------- */
+
+.site-header {
+    background-color: #35424a;
+    color: #ffffff;
+    padding: 1rem 0; 
+    text-align: center;
+}
+
+.intro, .features, .links {
+    padding: 20px;
+    margin: 20px auto;
+    background-color: #ffffff;
+    max-width: 800px;
+    border-radius: 5px; 
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    transition: background-color 0.3s;
+}
+
+ul {
+    list-style-type: square;
+}
+
+a {
+    color: #e8491d;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #35424a;
+    color: #ffffff;
+    margin-top: 20px;
+}
+
+/* Стилі для елементів Лаб 3 */
+.lab-task {
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 15px;
+    margin-bottom: 15px;
+}
+input, button {
+    padding: 8px;
+    margin: 5px 0;
+}
+button {
+    cursor: pointer;
+    background-color: #e8491d;
+    color: white;
+    border: none;
+    border-radius: 4px;
+}
+button:hover {
+    background-color: #333;
+}
+
+/* Адаптивність */
+@media (max-width: 600px) {
+    .site-header h1 {
+        font-size: 1.5rem; 
+    }
+
+    .intro, .features, .links {
+        margin: 10px; 
+        padding: 15px;
+    }
+
+    body {
+        font-size: 14px; 
+    }
+}

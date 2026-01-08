@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лабораторна робота №3</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="light-theme">
+
+    <header class="site-header">
+        <h1>Лабораторна робота №3</h1>
+        <!-- Завдання 1: Кнопка зміни теми -->
+        <button id="theme-toggle" style="margin-top: 10px;">Змінити тему</button>
+    </header>
+
+    <main>
+        <section class="features" id="lab3-tasks">
+            
+            <!-- Завдання 2: Реактивне вітання -->
+            <div class="lab-task">
+                <h3>Завдання 2: Вітання</h3>
+                <input type="text" id="username-input" placeholder="Введіть ваше ім'я">
+                <p id="greeting-msg" style="font-weight: bold; color: green;"></p>
+            </div>
+
+            <!-- Завдання 3: Додавання коментарів (ВИПРАВЛЕНО) -->
+            <div class="lab-task">
+                <h3>Завдання 3: Додати коментар</h3>
+                <!-- Використовуємо форму, як в завданні -->
+                <form id="comment-form">
+                    <input type="text" id="comment-author" placeholder="Ваше Ім'я" required style="display:block; margin-bottom:5px;">
+                    <textarea id="comment-text" placeholder="Ваш коментар" required style="display:block; width: 300px; margin-bottom:5px;"></textarea>
+                    <button type="submit">Додати</button>
+                </form>
+                <ul id="comments-container" style="margin-top: 15px;">
+                    <!-- Сюди будуть додаватись елементи -->
+                </ul>
+            </div>
+
+            <!-- Завдання 4: Fetch HTML -->
+            <div class="lab-task">
+                <h3>Завдання 4: Динамічний контент (HTML)</h3>
+                <button id="load-html-btn">Завантажити новину</button>
+                <div id="html-content-container" style="margin-top: 10px; border: 1px dashed #ccc; padding: 10px;"></div>
+            </div>
+
+            <!-- Завдання 5: Fetch JSON -->
+            <div class="lab-task">
+                <h3>Завдання 5: Динамічні дані (JSON)</h3>
+                <button id="load-json-btn">Завантажити розклад</button>
+                <div id="json-content-container" style="margin-top: 10px;"></div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
